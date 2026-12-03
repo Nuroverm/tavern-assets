@@ -7,6 +7,6 @@ Format: 256x256 Square WebP
 
 ### CDN URL Format:
 - **jsDelivr (Global & CN High-Speed CDN)**:
-  `https://testingcf.jsdelivr.net/gh/bpmstall/tavern-assets@main/avatars/revenge-heroes/{hero}_{expression}.webp`
+  `https://testingcf.jsdelivr.net/gh/Nuroverm/tavern-assets@main/avatars/revenge-heroes/{hero}_{expression}.webp`
 - **GitHub Raw**:
-  `https://raw.githubusercontent.com/bpmstall/tavern-assets/main/avatars/revenge-heroes/{hero}_{expression}.webp`
+  `https://raw.githubusercontent.com/Nuroverm/tavern-assets/main/avatars/revenge-heroes/{hero}_{expression}.webp`
